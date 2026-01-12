@@ -6,7 +6,7 @@ publish = false
 description = "A crate for building sqlc plugins"
 
 [dependencies]
-prost = "0.14.1"
+prost = "0.14.3"
 sqlparser = "0.59"
 
 [build-dependencies]
